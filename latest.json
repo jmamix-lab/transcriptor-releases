@@ -1,9 +1,9 @@
 {
-  "build": 116,
-  "version": "0.1.116",
+  "build": 117,
+  "version": "0.1.117",
   "novedades": [
-    "Al soltar la barra de la derecha ya no aparece el cartel de «Volver a donde estabas»",
-    "«Volver a lo que suena» ya no aparece con el audio en pausa",
-    "Mientras escribes una nota, «Volver al vivo» ya no la tapa"
+    "Grabando, la pausa queda arriba del ■ y el punto para seguir grabando late los primeros segundos",
+    "La nota se escribe pegada al teclado, con más lugar y los botones arriba",
+    "Las fotos se pasan con flechas ‹ › y se agrega otra con la cámara de abajo"
   ]
 }
