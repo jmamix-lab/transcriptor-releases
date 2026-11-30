@@ -1,9 +1,9 @@
 {
-  "build": 115,
-  "version": "0.1.115",
+  "build": 116,
+  "version": "0.1.116",
   "novedades": [
-    "Partir y Unir vuelven a la vista al tocar un párrafo ya transcripto",
-    "Pausa más clara: el punto de grabar para seguir y el tiempo que parpadea",
-    "La barra de la derecha más fina y el texto se mueve mientras la recorres"
+    "Al soltar la barra de la derecha ya no aparece el cartel de «Volver a donde estabas»",
+    "«Volver a lo que suena» ya no aparece con el audio en pausa",
+    "Mientras escribes una nota, «Volver al vivo» ya no la tapa"
   ]
 }
