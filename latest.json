@@ -1,9 +1,9 @@
 {
-  "build": 114,
-  "version": "0.1.114",
+  "build": 115,
+  "version": "0.1.115",
   "novedades": [
-    "Grabando más claro: pausa a la vista y al tocar ■ eliges Seguir, Terminar o Descartar (con Deshacer)",
-    "Series con su dibujo, Recortar con tijeras y la barra de la derecha que muestra a dónde vas",
-    "Corregir quién habló es más simple y Partir y Unir están dentro de Editar"
+    "Partir y Unir vuelven a la vista al tocar un párrafo ya transcripto",
+    "Pausa más clara: el punto de grabar para seguir y el tiempo que parpadea",
+    "La barra de la derecha más fina y el texto se mueve mientras la recorres"
   ]
 }
