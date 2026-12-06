@@ -1,9 +1,9 @@
 {
-  "build": 117,
-  "version": "0.1.117",
+  "build": 118,
+  "version": "0.1.118",
   "novedades": [
-    "Grabando, la pausa queda arriba del ■ y el punto para seguir grabando late los primeros segundos",
-    "La nota se escribe pegada al teclado, con más lugar y los botones arriba",
-    "Las fotos se pasan con flechas ‹ › y se agrega otra con la cámara de abajo"
+    "Una grabación terminada se puede seguir grabando desde ⋮ → Seguir grabando",
+    "Las fotos se recortan y enderezan, y su texto se lee en la hoja «Texto»",
+    "Cada serie tiene la pestaña Archivos para ver, elegir y mover lo adjunto"
   ]
 }
