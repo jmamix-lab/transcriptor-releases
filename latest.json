@@ -1,9 +1,9 @@
 {
-  "build": 118,
-  "version": "0.1.118",
+  "build": 119,
+  "version": "0.1.119",
   "novedades": [
-    "Una grabación terminada se puede seguir grabando desde ⋮ → Seguir grabando",
-    "Las fotos se recortan y enderezan, y su texto se lee en la hoja «Texto»",
-    "Cada serie tiene la pestaña Archivos para ver, elegir y mover lo adjunto"
+    "Las advertencias se ven con un triángulo ámbar, distinto de los errores",
+    "La Agenda crece desde «Hoy» y las reuniones que ya pasaron también se abren",
+    "«Quién habló» está en el ⋮ de la grabación y la pausa se ve más clara"
   ]
 }
