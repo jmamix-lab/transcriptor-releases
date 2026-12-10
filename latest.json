@@ -1,9 +1,9 @@
 {
-  "build": 119,
-  "version": "0.1.119",
+  "build": 120,
+  "version": "0.1.120",
   "novedades": [
-    "Las advertencias se ven con un triángulo ámbar, distinto de los errores",
-    "La Agenda crece desde «Hoy» y las reuniones que ya pasaron también se abren",
-    "«Quién habló» está en el ⋮ de la grabación y la pausa se ve más clara"
+    "Puedes unir dos grabaciones desde la Biblioteca: elige dos y toca «Unir» (y si no era lo que querías, «Deshacer»).",
+    "Arriba de tus grabaciones aparecen las «Recién grabadas», y una reunión que empezó ayer y sigue en curso se ve en «Hoy».",
+    "Al recorrer lo que quedó «para revisar», el cartel ‹ 1 de 3 › te lleva de uno a otro; además, la onda de Grabando muestra mejor la diferencia entre voz floja y fuerte."
   ]
 }
