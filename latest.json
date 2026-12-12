@@ -1,9 +1,9 @@
 {
-  "build": 120,
-  "version": "0.1.120",
+  "build": 121,
+  "version": "0.1.121",
   "novedades": [
-    "Puedes unir dos grabaciones desde la Biblioteca: elige dos y toca «Unir» (y si no era lo que querías, «Deshacer»).",
-    "Arriba de tus grabaciones aparecen las «Recién grabadas», y una reunión que empezó ayer y sigue en curso se ve en «Hoy».",
-    "Al recorrer lo que quedó «para revisar», el cartel ‹ 1 de 3 › te lleva de uno a otro; además, la onda de Grabando muestra mejor la diferencia entre voz floja y fuerte."
+    "El resumen ordena lo dicho por tipo («Quedó para hacer», «Acuerdos y pedidos», «Fechas, montos y datos», «Temas») y marca lo que queda a confirmar; tocas un punto y lo ves entero, con ▶ para escuchar desde ahí.",
+    "Nueva «Acta para compartir»: el resumen listo para mandar, con «Revisar N puntos» para confirmar lo dudoso antes y «Compartir por WhatsApp» o «Copiar el texto».",
+    "El widget te deja elegir su fondo (sólido, medio o suave), y en pantallas chicas con letra grande la búsqueda, la ventana de Unir y las pestañas de la Biblioteca se ven enteras."
   ]
 }
