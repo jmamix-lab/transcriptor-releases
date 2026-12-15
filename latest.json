@@ -1,9 +1,9 @@
 {
-  "build": 121,
-  "version": "0.1.121",
+  "build": 122,
+  "version": "0.1.122",
   "novedades": [
-    "El resumen ordena lo dicho por tipo («Quedó para hacer», «Acuerdos y pedidos», «Fechas, montos y datos», «Temas») y marca lo que queda a confirmar; tocas un punto y lo ves entero, con ▶ para escuchar desde ahí.",
-    "Nueva «Acta para compartir»: el resumen listo para mandar, con «Revisar N puntos» para confirmar lo dudoso antes y «Compartir por WhatsApp» o «Copiar el texto».",
-    "El widget te deja elegir su fondo (sólido, medio o suave), y en pantallas chicas con letra grande la búsqueda, la ventana de Unir y las pestañas de la Biblioteca se ven enteras."
+    "Al tocar ■ la grabación se abre enseguida y el último tramo se termina de escribir ahí mismo; si compartes o copias antes, se espera a que esté completo.",
+    "Nueva ficha de cada persona: sus datos, Editar y Borrar, y «Ver ficha» desde quién habló y desde Tareas.",
+    "La onda de Grabando muestra la voz más clara sobre el ruido, también al volver de otra app; «Volver al vivo» pasa a un botón redondo, y en teléfonos chicos con el teclado abierto los diálogos y la edición se ven enteros."
   ]
 }
