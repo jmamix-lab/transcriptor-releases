@@ -1,9 +1,9 @@
 {
-  "build": 122,
-  "version": "0.1.122",
+  "build": 123,
+  "version": "0.1.123",
   "novedades": [
-    "Al tocar ■ la grabación se abre enseguida y el último tramo se termina de escribir ahí mismo; si compartes o copias antes, se espera a que esté completo.",
-    "Nueva ficha de cada persona: sus datos, Editar y Borrar, y «Ver ficha» desde quién habló y desde Tareas.",
-    "La onda de Grabando muestra la voz más clara sobre el ruido, también al volver de otra app; «Volver al vivo» pasa a un botón redondo, y en teléfonos chicos con el teclado abierto los diálogos y la edición se ven enteros."
+    "El resumen se lee más limpio: cada punto en su renglón, lo dudoso con un triangulito, y al tocar un punto ves quién lo dijo y puedes escucharlo desde ahí; las pestañas de la grabación ahora llevan íconos.",
+    "Antes de copiar o compartir un resumen con puntos sin confirmar, un aviso te deja revisarlos; si sigues igual, esos puntos salen marcados «(a confirmar)».",
+    "Al recortar el final de una grabación, lo cortado ya no se vuelve a transcribir ni deja el aviso de «incompleto», y la duración que se ve es la recortada."
   ]
 }
