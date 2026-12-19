@@ -1,9 +1,9 @@
 {
-  "build": 123,
-  "version": "0.1.123",
+  "build": 124,
+  "version": "0.1.124",
   "novedades": [
-    "El resumen se lee más limpio: cada punto en su renglón, lo dudoso con un triangulito, y al tocar un punto ves quién lo dijo y puedes escucharlo desde ahí; las pestañas de la grabación ahora llevan íconos.",
-    "Antes de copiar o compartir un resumen con puntos sin confirmar, un aviso te deja revisarlos; si sigues igual, esos puntos salen marcados «(a confirmar)».",
-    "Al recortar el final de una grabación, lo cortado ya no se vuelve a transcribir ni deja el aviso de «incompleto», y la duración que se ve es la recortada."
+    "La grabación suma dos pestañas: Tareas, con lo que hay que hacer separado en «Sin hacer» y «Hechas», quién lo tiene y el minuto en que se dijo, y Archivos, con los documentos de esa reunión.",
+    "Un puntito en las pestañas Resumen y Tareas te avisa cuando llegó algo nuevo que todavía no viste; el resumen termina con «Ver en Tareas ›».",
+    "Al compartir una grabación con puntos sin confirmar, primero aparece un aviso para revisarlos, y en pantallas chicas ese aviso ya no se corta."
   ]
 }
