@@ -1,9 +1,9 @@
 {
-  "build": 124,
-  "version": "0.1.124",
+  "build": 125,
+  "version": "0.1.125",
   "novedades": [
-    "La grabación suma dos pestañas: Tareas, con lo que hay que hacer separado en «Sin hacer» y «Hechas», quién lo tiene y el minuto en que se dijo, y Archivos, con los documentos de esa reunión.",
-    "Un puntito en las pestañas Resumen y Tareas te avisa cuando llegó algo nuevo que todavía no viste; el resumen termina con «Ver en Tareas ›».",
-    "Al compartir una grabación con puntos sin confirmar, primero aparece un aviso para revisarlos, y en pantallas chicas ese aviso ya no se corta."
+    "En Mis palabras, al quitar una aparece «Se quitó · Deshacer» dentro de la misma ventana, y en el ⋮ está «Quitar todas…».",
+    "El final del resumen queda más limpio: dice qué formato usa tu IA, con «Cambiar ›», y las tareas llevan íconos claros según su tipo.",
+    "Al compartir el acta, el aviso dice cuántos puntos quedan por confirmar y esos puntos salen marcados «(a confirmar)»."
   ]
 }
