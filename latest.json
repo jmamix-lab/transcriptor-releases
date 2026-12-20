@@ -1,9 +1,7 @@
 {
-  "build": 125,
-  "version": "0.1.125",
+  "build": 126,
+  "version": "0.1.126",
   "novedades": [
-    "En Mis palabras, al quitar una aparece «Se quitó · Deshacer» dentro de la misma ventana, y en el ⋮ está «Quitar todas…».",
-    "El final del resumen queda más limpio: dice qué formato usa tu IA, con «Cambiar ›», y las tareas llevan íconos claros según su tipo.",
-    "Al compartir el acta, el aviso dice cuántos puntos quedan por confirmar y esos puntos salen marcados «(a confirmar)»."
+    "En la Biblioteca, «Recién grabadas» se ve igual que el resto de la lista: líneas finas entre las grabaciones y la hora alineada con las flechas de abajo."
   ]
 }
