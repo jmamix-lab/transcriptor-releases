@@ -1,7 +1,7 @@
 {
-  "build": 126,
-  "version": "0.1.126",
+  "build": 127,
+  "version": "0.1.127",
   "novedades": [
-    "En la Biblioteca, «Recién grabadas» se ve igual que el resto de la lista: líneas finas entre las grabaciones y la hora alineada con las flechas de abajo."
+    "Arreglos por dentro: el resumen, las tareas y Mis palabras funcionan igual que antes, sobre una base más ordenada."
   ]
 }
