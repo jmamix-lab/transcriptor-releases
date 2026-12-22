@@ -1,7 +1,9 @@
 {
-  "build": 127,
-  "version": "0.1.127",
+  "build": 128,
+  "version": "0.1.128",
   "novedades": [
-    "Arreglos por dentro: el resumen, las tareas y Mis palabras funcionan igual que antes, sobre una base más ordenada."
+    "En Ajustes, la fila nueva «Avisos» te deja elegir qué avisos llegan; con el teléfono bloqueado, los avisos no muestran títulos ni notas.",
+    "La app ya no borra audio por su cuenta si hay un silencio largo o mucho movimiento, y al compartir el audio no sale lo que recortaste.",
+    "Si tu IA no llega a leer toda la grabación a tiempo, el resumen sale igual y dice hasta qué minuto llega."
   ]
 }
