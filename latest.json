@@ -1,9 +1,9 @@
 {
-  "build": 128,
-  "version": "0.1.128",
+  "build": 129,
+  "version": "0.1.129",
   "novedades": [
-    "En Ajustes, la fila nueva «Avisos» te deja elegir qué avisos llegan; con el teléfono bloqueado, los avisos no muestran títulos ni notas.",
-    "La app ya no borra audio por su cuenta si hay un silencio largo o mucho movimiento, y al compartir el audio no sale lo que recortaste.",
-    "Si tu IA no llega a leer toda la grabación a tiempo, el resumen sale igual y dice hasta qué minuto llega."
+    "Al unir, separar o seguir una grabación no se pierde texto, y lo que recortaste al principio o al final sigue recortado.",
+    "El PDF del resumen ya no muestra fotos ni duración de lo que recortaste.",
+    "Con dos reuniones a la vez, la grabación toma la que tiene invitados o videollamada."
   ]
 }
