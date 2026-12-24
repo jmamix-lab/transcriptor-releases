@@ -1,9 +1,9 @@
 {
-  "build": 129,
-  "version": "0.1.129",
+  "build": 130,
+  "version": "0.1.130",
   "novedades": [
-    "Al unir, separar o seguir una grabación no se pierde texto, y lo que recortaste al principio o al final sigue recortado.",
-    "El PDF del resumen ya no muestra fotos ni duración de lo que recortaste.",
-    "Con dos reuniones a la vez, la grabación toma la que tiene invitados o videollamada."
+    "Toca una tarea para ver quién la hace, para cuándo es y dónde se dijo, y escuchar ese momento.",
+    "Las fotos se abren desde su lugar en el texto, y puedes copiar solo una parte de lo que dicen.",
+    "La Agenda muestra el mes entero, y la copia de seguridad se puede enviar a Drive u otra app."
   ]
 }
