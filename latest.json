@@ -1,9 +1,9 @@
 {
-  "build": 130,
-  "version": "0.1.130",
+  "build": 131,
+  "version": "0.1.131",
   "novedades": [
-    "Toca una tarea para ver quién la hace, para cuándo es y dónde se dijo, y escuchar ese momento.",
-    "Las fotos se abren desde su lugar en el texto, y puedes copiar solo una parte de lo que dicen.",
-    "La Agenda muestra el mes entero, y la copia de seguridad se puede enviar a Drive u otra app."
+    "Lo que recortas ya no sale al compartir el resumen ni las tareas, y al unir dos grabaciones se conservan las tareas y consultas de las dos.",
+    "Las consultas anteriores quedan a mano, y los archivos de una grabación se ven en miniatura, con el minuto al que pertenecen.",
+    "Guardar y restaurar una copia de seguridad van por separado, con pasos más claros."
   ]
 }
